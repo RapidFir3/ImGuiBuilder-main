@@ -1,7 +1,10 @@
 # IMGUI BUILDER
 
-The project consists a gui editor of the Imgui framework
+Bir zamanlar ImGui projelerimi geliştirmek için kullandığım bir arayüzdü.
 
+ImGui tasarımında yeni olan arkadaşların işine yarayacağına kesinlikle eminim.
+
+Projenin creditleri elbette bana ait değil, aşağıdalar.
 
 ## EDITOR
 ![imgui_capture_0008](https://cdn.discordapp.com/attachments/729202164504854628/835722472300216381/EkL341h9n3.gif)
